@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101828">
+  <title>OrgSol | Recruitment Workspace</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main id="loginView" class="login-shell">
+    <section class="login-card">
+      <div class="brand-mark">O</div>
+      <p class="eyebrow">RECRUITMENT WORKSPACE</p>
+      <h1>Welcome to OrgSol</h1>
+      <p class="muted">Your recruitment operations, in one place.</p>
+      <form id="loginForm">
+        <label>Email address<input id="email" type="email" autocomplete="username" required placeholder="you@company.com"></label>
+        <label>Password<input id="password" type="password" autocomplete="current-password" required placeholder="Enter your password"></label>
+        <button class="primary full" type="submit">Sign in <span>→</span></button>
+        <p id="loginMessage" class="message" role="status"></p>
+      </form>
+      <p class="tiny">Access is provided by your OrgSol administrator.</p>
+    </section>
+  </main>
+
+  <div id="appView" class="app hidden">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark small">O</span><span>OrgSol<small>RECRUITMENT HUB</small></span></a>
+      <div class="nav-label">WORKSPACE</div>
+      <nav id="nav">
+        <button class="nav-item active" data-page="dashboard">▦ <span>Dashboard</span></button>
+        <button class="nav-item" data-page="Candidates">♙ <span>Candidates</span></button>
+        <button class="nav-item" data-page="Clients">▣ <span>Clients</span></button>
+        <button class="nav-item" data-page="Jobs">▤ <span>Jobs</span></button>
+        <button class="nav-item" data-page="Followups">◷ <span>Follow-ups</span></button>
+        <button class="nav-item" data-page="Tasks">☑ <span>Tasks</span></button>
+        <button class="nav-item admin-only" data-page="team">♧ <span>Team</span></button>
+      </nav>
+      <div class="sidebar-bottom"><div class="avatar" id="userAvatar">O</div><div class="user-meta"><b id="userName">User</b><small id="userRole">Team member</small></div><button id="logoutBtn" class="icon-btn" title="Sign out">↪</button></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><p class="eyebrow">ORG SOL / WORKSPACE</p><h1 id="pageTitle">Dashboard</h1></div><div class="top-actions"><span class="live-dot"></span><span class="muted small-text">Workspace active</span><button class="primary" id="quickAdd">＋ Add candidate</button></div></header>
+      <section id="content" class="content"></section>
+    </main>
+  </div>
+
+  <dialog id="recordDialog">
+    <form id="recordForm" method="dialog">
+      <div class="dialog-head"><div><p class="eyebrow">ORG SOL</p><h2 id="dialogTitle">Add record</h2></div><button type="button" class="icon-btn" id="closeDialog">✕</button></div>
+      <div id="formFields" class="form-grid"></div>
+      <div class="dialog-actions"><button type="button" class="secondary" id="cancelDialog">Cancel</button><button class="primary" type="submit">Save record</button></div>
+    </form>
+  </dialog>
+  <script src="/app.js"></script>
+</body>
+</html>
